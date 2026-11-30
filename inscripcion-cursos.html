@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inscripción</title>
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+     <header class="header">
+       <div class="cabecera">
+      <a class="isologo" href="index.html"><img src="./img/isologo-taller.png" alt="isologo-taller" /></a>
+     
+      <h1>el taller</h1>
+      </div>
+        
+
+      <nav>
+        <ul>
+          <li><a href="que-es-la-ceramica.html">CERÁMICA</a></li>
+          <li><a href="cursos.html">CURSOS</a></li>
+          <li><a href="inscripcion-cursos.html">INSCRIPCIÓN</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+        <h2>Inscripción a los cursos</h2>
+        <p>Los campos señalados con * son obligatorios</p>
+
+        <form class="formulario">
+            <fieldset>
+                <legend>Detalles de la inscripción</legend>
+
+                <label for="nombre">Nombre *</label>
+                <input type="text" id="nombre" name="nombre" required>
+
+                <label for="apellidos">Apellidos *</label>
+                <input type="text" id="apellidos" name="apellidos" required>
+
+                <label for="email">Correo electrónico *</label>
+                <input type="email" id="email" name="email" required>
+
+                <label for="telefono">Teléfono *</label>
+                <input type="tel" id="telefono" name="telefono" required>
+
+                 <label for="fecha_nacimiento">Fecha de nacimiento *</label>
+                <input type="date" id="fecha_nacimiento" name="fecha_nacimiento" required>
+
+                <label for="curso">Curso *</label>
+                <select name="curso" id="curso" required>
+                    <option value="" selected disabled> Selecciona el curso</option>
+                    <option value="torno">Torno</option>
+                    <option value="ceramica">Cerámica</option>
+                    <option value="modelado">Modelado</option>
+                    <option value="esmaltes">Esmaltes</option>
+                    <option value="joyeria_cerámica">Joyeria cerámica</option>
+                </select>
+
+                
+            </fieldset>
+
+            <fieldset>
+                <legend>Otras informaciones</legend>
+
+                <fieldset>
+                    <legend>¿Has hecho otros cursos con nosotros? * </legend>
+
+                    <label for="curso_si">Sí</label>
+                    <input type="radio" id="curso_si" name="otros_cursos" value="si" required>
+
+                    <label for="curso_no">No</label>
+                    <input type="radio" id="curso_no" name="otros_cursos" value="no" required>
+                
+                </fieldset>
+
+              
+                    <label for="comentarios">¿Quieres comentar o preguntar algo?</label>
+                    <textarea name="comentarios" id="comentarios"></textarea>
+                
+
+            </fieldset>
+
+            <fieldset>
+                <legend>Elige un método de pago *</legend>
+
+                
+                <input type="radio" id="transferencia" name="metodo_de_pago" value="transferencia" required>
+                <label for="transferencia">Transferencia</label>
+
+                <input type="radio" id="tarjeta" name="metodo_de_pago" value="tarjeta" required>
+                <label for="tarjeta">Tarjeta de débito / crédito</label>
+
+                <input type="radio" id="efectivo" name="metodo_de_pago" value="efectivo" required>
+                <label for="efectivo">En efectivo</label>
+            </fieldset>
+
+            <p>INFORMACIÓN SOBRE PROTECCIÓN DE DATOS DE <strong>EL TALLER</strong>. <strong>Finalidades</strong> recogida de datos para la inscripción como socio del interesado. <strong>Legitimación</strong>: Consentimiento del interesado. <strong>Destinatarios:</strong> No están previstas cesiones de datos a terceros, excepto obligación legal. <strong>Derechos</strong>: Puede retirar su consentimiento en cualquier momento, así como acceder, rectificar, suprimir sus datos y otros derechos dirigiéndose a <a href="mailto:info@eltaller.es">info@eltaller.es.</a> <strong>Información Adicional</strong>: Puede ampliar la información en el enlace de <a href=""> Aviso Legal</a> y <a href="">Política de privacidad</a>.</p>
+
+            <p>
+                <input type="checkbox" id="politica_privacidad" name="politica_privacidad" required>
+                <label for="politica_privacidad"> He leído y acepto la <a href="">política de privacidad</a> *</label>
+            </p>
+
+            <button type="submit"> INSCRÍBEME </button>
+
+
+        </form>
+
+    </main>
+
+        <footer class="footer">
+      <nav>
+        <ul>
+          <a href=""><li>Aviso legal</li></a>
+          <a href=""><li>Política de privacidad</li></a>
+          <a href=""><li>Politica de cookies</li></a>
+        </ul>
+      </nav>
+
+      <p><time datetime="2026">2026</time> &#xA9; Joan Esteve Rico</p>
+    </footer>
+    
+</body>
+</html>
